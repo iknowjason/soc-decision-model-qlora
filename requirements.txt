@@ -1,0 +1,7 @@
+# Pinned for reproducibility. The notebook installs these on the free GPU runtime.
+# Unsloth pulls compatible torch/transformers/trl/peft/bitsandbytes wheels.
+unsloth==2025.11.1
+openai>=1.40
+scikit-learn
+matplotlib
+datasets

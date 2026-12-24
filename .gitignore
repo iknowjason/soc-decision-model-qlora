@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Training artifacts
+outputs/
+_repo/
+
+# Trained adapter (commit deliberately for the fast-path demo; see INSTRUCTOR.md)
+adapter/*
+!adapter/README.md

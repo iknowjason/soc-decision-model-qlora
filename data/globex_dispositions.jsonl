@@ -1,0 +1,60 @@
+{"alert": {"rule": "Account logon", "account": "svc-scheduler", "logon_type": 2, "logon_type_name": "Interactive", "src_host": "WS-311", "dst_host": "WS-512", "time": "02:16"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-scheduler", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-087", "dst_host": "WS-104", "time": "09:12"}, "disposition": "close_benign"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "kobrien", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "01:19"}, "disposition": "escalate"}
+{"alert": {"rule": "Host access", "account": "adiallo", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-087", "dst_host": "FIN-DB-01", "time": "17:48"}, "disposition": "close_benign"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "WS-087", "dst_subnet": "10.20.0.0/24", "ports": 1171, "time": "22:33"}, "disposition": "escalate"}
+{"alert": {"rule": "Host access", "account": "mrossi", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-220", "dst_host": "FIN-WS-01", "time": "08:28"}, "disposition": "close_benign"}
+{"alert": {"rule": "Account logon", "account": "", "logon_type": 10, "src_host": "WS-087", "time": "03:12"}, "disposition": "need_more_info"}
+{"alert": {"rule": "Multiple failed logons then success", "account": "lmartin", "failed_count": 21, "result": "success", "src_host": "WS-512", "time": "04:09"}, "disposition": "contain"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 4, "logon_type_name": "Batch", "src_host": "WS-087", "dst_host": "APP-07", "time": "10:01"}, "disposition": "close_benign"}
+{"alert": {"rule": "Multiple failed logons then success", "account": "pnguyen", "failed_count": 28, "result": "success", "src_host": "WS-104", "time": "16:38"}, "disposition": "contain"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "dsmith", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "17:53"}, "disposition": "close_benign"}
+{"alert": {"rule": "Account logon", "account": "svc-iis-web", "logon_type": 2, "logon_type_name": "Interactive", "src_host": "WS-220", "dst_host": "APP-07", "time": "09:09"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 4, "logon_type_name": "Batch", "src_host": "WS-087", "dst_host": "DB-03", "time": "16:35"}, "disposition": "close_benign"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "adiallo", "src_host": "IT-ADMIN-01", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "01:53"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 10, "logon_type_name": "RemoteInteractive", "src_host": "WS-311", "dst_host": "APP-07", "time": "05:50"}, "disposition": "escalate"}
+{"alert": {"rule": "Multiple failed logons then success", "account": "rgarcia", "failed_count": 19, "result": "success", "src_host": "EXTERNAL", "time": "16:48"}, "disposition": "contain"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "lmartin", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "13:16"}, "disposition": "close_benign"}
+{"alert": {"rule": "Multiple failed logons then success", "account": "twhite", "failed_count": 38, "result": "success", "src_host": "WS-512", "time": "06:56"}, "disposition": "contain"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "WS-087", "dst_subnet": "10.20.0.0/24", "ports": 898, "time": "03:33"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-sql-prod", "logon_type": 5, "logon_type_name": "Service", "src_host": "WS-220", "dst_host": "WS-311", "time": "23:35"}, "disposition": "close_benign"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "VULN-SCAN-01", "dst_subnet": "10.20.0.0/24", "ports": 528, "time": "00:52"}, "disposition": "close_benign"}
+{"alert": {"rule": "Host access", "account": "adiallo", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-104", "dst_host": "FIN-WS-01", "time": "18:52"}, "disposition": "close_benign"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "kobrien", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "22:16"}, "disposition": "escalate"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "kobrien", "src_host": "WS-512", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "14:15"}, "disposition": "escalate"}
+{"alert": {"rule": "Host access", "account": "adiallo", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-087", "dst_host": "FIN-DB-01", "time": "12:53"}, "disposition": "close_benign"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "WS-512", "dst_subnet": "10.20.0.0/24", "ports": 274, "time": "04:44"}, "disposition": "escalate"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "VULN-SCAN-01", "dst_subnet": "10.20.0.0/24", "ports": 2153, "time": "14:47"}, "disposition": "close_benign"}
+{"alert": {"rule": "Host access", "account": "rgarcia", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-512", "dst_host": "FIN-APP-02", "time": "12:21"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "", "logon_type": 10, "src_host": "WS-087", "time": "05:23"}, "disposition": "need_more_info"}
+{"alert": {"rule": "Host access", "account": "dsmith", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-104", "dst_host": "FIN-APP-02", "time": "15:05"}, "disposition": "escalate"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "lmartin", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "01:33"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-iis-web", "logon_type": 2, "logon_type_name": "Interactive", "src_host": "WS-104", "dst_host": "WS-220", "time": "20:55"}, "disposition": "escalate"}
+{"alert": {"rule": "Host access", "account": "kobrien", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-220", "dst_host": "FIN-DB-01", "time": "14:47"}, "disposition": "close_benign"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "WS-220", "dst_subnet": "10.20.0.0/24", "ports": 3708, "time": "08:47"}, "disposition": "escalate"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "kobrien", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "10:25"}, "disposition": "close_benign"}
+{"alert": {"rule": "Multiple failed logons then success", "account": "lmartin", "failed_count": 10, "result": "success", "src_host": "WS-104", "time": "18:05"}, "disposition": "contain"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "dsmith", "src_host": "IT-ADMIN-01", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "08:19"}, "disposition": "close_benign"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 2, "logon_type_name": "Interactive", "src_host": "WS-220", "dst_host": "WS-512", "time": "14:56"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 10, "logon_type_name": "RemoteInteractive", "src_host": "WS-104", "dst_host": "WS-311", "time": "16:54"}, "disposition": "escalate"}
+{"alert": {"rule": "Host access", "account": "mrossi", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-104", "dst_host": "FIN-WS-01", "time": "18:35"}, "disposition": "close_benign"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "VULN-SCAN-01", "dst_subnet": "10.20.0.0/24", "ports": 3553, "time": "02:49"}, "disposition": "close_benign"}
+{"alert": {"rule": "Host access", "account": "lmartin", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-087", "dst_host": "FIN-APP-02", "time": "13:42"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-iis-web", "logon_type": 5, "logon_type_name": "Service", "src_host": "WS-220", "dst_host": "WS-220", "time": "23:19"}, "disposition": "close_benign"}
+{"alert": {"rule": "Host access", "account": "lmartin", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-104", "dst_host": "FIN-APP-02", "time": "13:05"}, "disposition": "escalate"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "lmartin", "src_host": "IT-ADMIN-02", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "14:49"}, "disposition": "close_benign"}
+{"alert": {"rule": "Account logon", "account": "", "logon_type": 2, "src_host": "WS-311", "time": "07:28"}, "disposition": "need_more_info"}
+{"alert": {"rule": "Multiple failed logons then success", "account": "jchen", "failed_count": 35, "result": "success", "src_host": "EXTERNAL", "time": "09:51"}, "disposition": "contain"}
+{"alert": {"rule": "Host access", "account": "dsmith", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-104", "dst_host": "FIN-DB-01", "time": "15:46"}, "disposition": "escalate"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "WS-220", "dst_subnet": "10.20.0.0/24", "ports": 1864, "time": "19:08"}, "disposition": "escalate"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "kobrien", "src_host": "IT-ADMIN-01", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "10:56"}, "disposition": "close_benign"}
+{"alert": {"rule": "Encoded PowerShell execution", "account": "lmartin", "src_host": "IT-ADMIN-01", "command": "powershell.exe -nop -w hidden -enc <base64>", "time": "22:04"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 5, "logon_type_name": "Service", "src_host": "WS-220", "dst_host": "APP-07", "time": "10:05"}, "disposition": "close_benign"}
+{"alert": {"rule": "Account logon", "account": "svc-globex-backup", "logon_type": 4, "logon_type_name": "Batch", "src_host": "WS-220", "dst_host": "WS-512", "time": "17:04"}, "disposition": "close_benign"}
+{"alert": {"rule": "Host access", "account": "rgarcia", "logon_type": 3, "logon_type_name": "Network", "src_host": "WS-311", "dst_host": "FIN-WS-01", "time": "14:05"}, "disposition": "escalate"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "VULN-SCAN-01", "dst_subnet": "10.20.0.0/24", "ports": 860, "time": "09:01"}, "disposition": "close_benign"}
+{"alert": {"rule": "Account logon", "account": "svc-scheduler", "logon_type": 10, "logon_type_name": "RemoteInteractive", "src_host": "WS-512", "dst_host": "DB-03", "time": "17:09"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "", "logon_type": 3, "src_host": "WS-104", "time": "16:43"}, "disposition": "need_more_info"}
+{"alert": {"rule": "Account logon", "account": "svc-iis-web", "logon_type": 10, "logon_type_name": "RemoteInteractive", "src_host": "WS-104", "dst_host": "DB-03", "time": "10:21"}, "disposition": "escalate"}
+{"alert": {"rule": "Account logon", "account": "svc-sql-prod", "logon_type": 5, "logon_type_name": "Service", "src_host": "WS-512", "dst_host": "WS-311", "time": "13:33"}, "disposition": "close_benign"}
+{"alert": {"rule": "Horizontal port scan", "src_host": "VULN-SCAN-01", "dst_subnet": "10.20.0.0/24", "ports": 3328, "time": "16:03"}, "disposition": "close_benign"}
