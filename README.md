@@ -62,7 +62,7 @@ A general LLM **closes it benign** ("backup service account, off-hours is normal
 
 1. Open `notebooks/soc_decision_model.ipynb` in **Colab** or **Kaggle**; set the runtime to a **T4 GPU**.
 2. Add your SANS LiteLLM key to the notebook **Secrets** as `LITELLM_API_KEY`.
-3. Run the cells top to bottom:
+3. Run the cells top to bottom (cell 5 sets `MODE`; keep the default `MODE='train'` to fine-tune it yourself — that's the point. `MODE='load'` uses a ready adapter for a live demo or a no-GPU fallback):
    - inspect the data (`data/globex_dispositions.jsonl`),
    - train the QLoRA adapter (~10 min),
    - run the **money-shot** alert and watch it get flipped,

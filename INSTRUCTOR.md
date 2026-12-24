@@ -20,16 +20,17 @@ Bonus demo: fine-tune a SOC decision model with QLoRA (Unsloth) on a free GPU, t
 
 | Phase | Time |
 |---|---|
-| Load base + **pre-trained adapter** | 2–3 min |
+| Load base + **pre-trained adapter** (`MODE='load'`) | 2–3 min |
 | Run the pipeline on the eval set + money-shot alert | 2–4 min |
 | Walk the calibration picture + economics table | 3–5 min |
 | **Total (live)** | **≈ 8–12 min** |
 
 ## Pre-run checklist (do this before class)
 
-1. Run the whole notebook once on a T4 to warm it and shake out any version drift.
-2. **Commit the trained `adapter/`** (or drop it in shared storage) so the live demo loads it instead of training. Remove `adapter/` from `.gitignore` if you want it in the repo, or attach it to a release.
-3. Confirm the generator model name in cell 3 (`GENERATOR_MODEL`) matches a model your LiteLLM proxy actually exposes, and that `OPENAI_API_BASE` is correct for your router.
+1. Run the whole notebook once on a T4 (`MODE='train'`) to warm it and shake out any version drift.
+2. **Keep the trained `adapter/`** so the live demo can load it instead of training: either attach a zip of `adapter/` to a GitHub **release** (set `ADAPTER_RELEASE_URL` in cell 5) or `git add -f adapter/adapter_config.json adapter/adapter_model.safetensors`.
+3. For the live demo, set **`MODE = 'load'`** in cell 5 — the notebook skips the data-format/train/save cells and loads the ready adapter (deterministic, ~8-12 min, no GPU-allocation gamble).
+4. Confirm the generator model name in cell 3 (`GENERATOR_MODEL`) matches a model your LiteLLM proxy actually exposes, and that `OPENAI_API_BASE` is correct for your router.
 4. Have a **Kaggle** copy ready as a fallback in case Colab won't allocate a free GPU on demo day.
 
 ## Talking points
